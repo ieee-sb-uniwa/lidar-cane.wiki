@@ -2,9 +2,7 @@
 
 Το buzzer θα ηχεί ώστε να προειδοποιεί τον χρήστη όταν: 
   
- -[Κάποιο εμπόδιο βρίσκεται υπερβολικά κοντά.](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Lidar)
-  
- -[Εντοπίζει κάποιο κενό.](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/IR-Sensor)
-
- -Ανοίγει το μπαστούνι.
+* [Κάποιο εμπόδιο βρίσκεται υπερβολικά κοντά.](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Lidar)  
+* [Εντοπίζει κάποιο κενό.](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/IR-Sensor)
+* Ανοίγει το μπαστούνι.
   
