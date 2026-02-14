@@ -42,7 +42,7 @@
 
 ## 5. Σχεδιαγράμματα
 
-### Τελικό προϊόν
+### 1. Τελικό προϊόν
 
 <img width="960" height="540" alt="Task 1" src="https://github.com/user-attachments/assets/b062c7f9-35b4-4704-bb27-bd2d259e07fc" />
 
@@ -57,7 +57,7 @@
 * [Servo](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Servo): Κατευθηντήριο μηχάνημα.
 * [Vibration motor](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Vibration-motor): Δευτερεύον τρόπος ειδοποίησης.
 
-### MVP
+### 2. MVP
 
 <img width="960" height="540" alt="Task 1(2)" src="https://github.com/user-attachments/assets/e1681c41-32f2-4ffb-af2c-20015a4a5614" />
 
