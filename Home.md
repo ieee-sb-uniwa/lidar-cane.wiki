@@ -61,19 +61,20 @@
 
 ### Τελικό προϊόν
 
-<img width="1920" height="1080" alt="Task 1" src="https://github.com/user-attachments/assets/b062c7f9-35b4-4704-bb27-bd2d259e07fc" />
-- Cane: είναι το σώμα του μπαστουνιού.
-- IMU: αξελερόμετρο για εύρεση κατεύθυνσης.
-- IR sensor: Αισθητήρας υπέρηθρων για εντοπισμό κενών.
-- Lidar: Αισθητήρας απόστασης.
-- Camera: Για την αναγνώριση φαναριών.
-- Power circuit: Κύκλωμα φόρτισης και τροφοδοσίας.
-- Raspberry pi: Επεξεργαστής.
-- Buzzer: Ειδοποίηση για διάφορες καταστάσεις.
-- Servo: Κατευθηντήριο μηχάνημα.
-- Vibration Motor: Δευτερεύον τρόπος ειδοποίησης.
+<img width="960" height="540" alt="Task 1" src="https://github.com/user-attachments/assets/b062c7f9-35b4-4704-bb27-bd2d259e07fc" />
+
+* Cane: είναι το σώμα του μπαστουνιού.
+* IMU: αξελερόμετρο για εύρεση κατεύθυνσης.
+* IR sensor: Αισθητήρας υπέρηθρων για εντοπισμό κενών.
+* Lidar: Αισθητήρας απόστασης.
+* Camera: Για την αναγνώριση φαναριών.
+* Power circuit: Κύκλωμα φόρτισης και τροφοδοσίας.
+* Raspberry pi: Επεξεργαστής.
+* Buzzer: Ειδοποίηση για διάφορες καταστάσεις.
+* Servo: Κατευθηντήριο μηχάνημα.
+* Vibration Motor: Δευτερεύον τρόπος ειδοποίησης.
 
 ### MVP
 
-<img width="1920" height="1080" alt="Task 1(2)" src="https://github.com/user-attachments/assets/e1681c41-32f2-4ffb-af2c-20015a4a5614" />
+<img width="960" height="540" alt="Task 1(2)" src="https://github.com/user-attachments/assets/e1681c41-32f2-4ffb-af2c-20015a4a5614" />
 
