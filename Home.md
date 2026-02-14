@@ -63,16 +63,16 @@
 
 <img width="960" height="540" alt="Task 1" src="https://github.com/user-attachments/assets/b062c7f9-35b4-4704-bb27-bd2d259e07fc" />
 
-* Cane: είναι το σώμα του μπαστουνιού.
-* IMU: αξελερόμετρο για εύρεση κατεύθυνσης.
-* IR sensor: Αισθητήρας υπέρηθρων για εντοπισμό κενών.
-* Lidar: Αισθητήρας απόστασης.
-* Camera: Για την αναγνώριση φαναριών.
-* Power circuit: Κύκλωμα φόρτισης και τροφοδοσίας.
-* Raspberry pi: Επεξεργαστής.
-* Buzzer: Ειδοποίηση για διάφορες καταστάσεις.
-* Servo: Κατευθηντήριο μηχάνημα.
-* Vibration Motor: Δευτερεύον τρόπος ειδοποίησης.
+* [Cane](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/%CE%A1%CE%B1%CE%B2%CE%B4%CE%AF): είναι το σώμα του μπαστουνιού.
+* [IMU](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/IMU): αξελερόμετρο για εύρεση κατεύθυνσης.
+* [IR sensor](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/IR-Sensor): Αισθητήρας υπέρηθρων για εντοπισμό κενών.
+* [Lidar](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Lidar): Αισθητήρας απόστασης.
+* [Camera](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Camera): Για την αναγνώριση φαναριών.
+* [Power circuit](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/%CE%9A%CF%8D%CE%BA%CE%BB%CF%89%CE%BC%CE%B1-%CF%84%CF%81%CE%BF%CF%86%CE%BF%CE%B4%CE%BF%CF%83%CE%AF%CE%B1%CF%82): Κύκλωμα φόρτισης και τροφοδοσίας.
+* [Raspberry pi](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Raspberry-pi): Επεξεργαστής.
+* [Buzzer](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Buzzer): Ειδοποίηση για διάφορες καταστάσεις.
+* [Servo](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Servo): Κατευθηντήριο μηχάνημα.
+* [Vibration motor](https://github.com/ieee-sb-uniwa/lidar-cane/wiki/Vibration-motor): Δευτερεύον τρόπος ειδοποίησης.
 
 ### MVP
 
